@@ -2,8 +2,8 @@ import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vite';
 import { svelte } from '@sveltejs/vite-plugin-svelte';
 
-// Link previews need full addresses. The publishing workflow passes the real one.
-process.env.VITE_SITE_URL ??= 'https://omdeepb69.github.io/Forme';
+// Link previews need full addresses.
+process.env.VITE_SITE_URL ??= 'https://formejournal.github.io';
 
 export default defineConfig({
   root: fileURLToPath(new URL('.', import.meta.url)),

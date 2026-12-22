@@ -72,7 +72,7 @@ npm run site          # run it in a browser
 npm run site:build    # build it into dist-site/
 ```
 
-[`site.yml`](.github/workflows/site.yml) publishes it to GitHub Pages when it changes. This needs **Settings → Pages → Source** set to **GitHub Actions** once. To show a waiting-list button for iPhone, put a form address in `site/config.ts`.
+`./publish-site.sh` builds it and publishes it at [formejournal.github.io](https://formejournal.github.io). To show a waiting-list button for iPhone, put a form address in `site/config.ts`.
 
 ## Development
 
