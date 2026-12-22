@@ -11,7 +11,7 @@
   import { notch, sheet as sheetSound, thunk } from '../lib/sound';
   import { sharePrint } from '../lib/share';
   import { hash } from '../lib/forme';
-  import { moodInk, moodWord, stockFor } from '../lib/palette';
+  import { moodInk, moodTitle, moodWord, stockFor } from '../lib/palette';
   import { RATIO } from '../lib/print';
   import SetType from '../ui/SetType.svelte';
   import Print from '../ui/Print.svelte';
@@ -60,7 +60,7 @@
     if (pulled) return void goodnight();
     if (at === 0) { save(); ui.flow = null; } else at -= 1;
   }
-  function moodName() { return `${/^[aeiou]/.test(moodWord(mood)) && moodWord(mood) !== 'at ease' ? 'An' : 'A'} ${moodWord(mood) === 'at ease' ? 'day at ease' : moodWord(mood) + ' day'}`; }
+  const moodName = () => moodTitle(mood);
   function goShort() { short = true; at = hadStanding ? 1 : 0; }
 
   const toggle = (id: string, s: 'inked' | 'partial' | 'standing') => {

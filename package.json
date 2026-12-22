@@ -8,6 +8,8 @@
     "build": "vite build",
     "check": "svelte-check --threshold error",
     "test": "node --test tests/logic.test.mjs",
+    "site": "vite --config site/vite.config.js --host 127.0.0.1",
+    "site:build": "vite build --config site/vite.config.js",
     "sync": "vite build && cap sync android"
   },
   "devDependencies": {

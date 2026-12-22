@@ -1,0 +1,5 @@
+html, body, #app { height: auto; }
+html, body { overflow: visible; overscroll-behavior: auto; }
+body { overflow-x: clip; }
+a { color: inherit; }
+noscript { display: block; padding: 40px 22px; }

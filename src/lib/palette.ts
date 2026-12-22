@@ -70,3 +70,9 @@ const WORDS = [
   ['sunk', 'low', 'heavy', 'strained', 'storming'],
 ];
 export const moodWord = (m: Mood) => WORDS[Math.min(4, Math.floor(m.y * 5))][Math.min(4, Math.floor(m.x * 5))];
+
+/** The headline a day gets when nobody writes one. */
+export function moodTitle(m: Mood) {
+  const w = moodWord(m);
+  return w === 'at ease' ? 'A day at ease' : `${/^[aeiou]/.test(w) ? 'An' : 'A'} ${w} day`;
+}

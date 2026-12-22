@@ -63,6 +63,17 @@ It needs Android 7 or later. To update, install a newer release over the old one
 
 There is no account and no server. Everything is stored on the phone, so **uninstalling the app deletes the journal**. Use **Settings → Save a copy** now and then, and **Bring one back** to restore it.
 
+## The website
+
+[`site/`](site) is a one-page taste of the app: shape your day, give it a headline and keep the printed page. It reuses the app's own drawing code, stores nothing, and never uploads what you type.
+
+```bash
+npm run site          # run it in a browser
+npm run site:build    # build it into dist-site/
+```
+
+[`site.yml`](.github/workflows/site.yml) publishes it to GitHub Pages when it changes. This needs **Settings → Pages → Source** set to **GitHub Actions** once. To show a waiting-list button for iPhone, put a form address in `site/config.ts`.
+
 ## Development
 
 Built with Svelte 5, TypeScript, Vite and Capacitor, with a WebGL2 shader for the raised type and a small native widget in Java. You need Node 24, JDK 21 and the Android SDK (platform 36, build tools 36.0.0).

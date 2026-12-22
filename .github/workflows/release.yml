@@ -3,7 +3,7 @@ name: Build and release
 on:
   push:
     branches: [main]
-    paths-ignore: ['**.md', 'docs/**']
+    paths-ignore: ['**.md', 'docs/**', 'site/**', '.github/workflows/site.yml']
   pull_request:
   workflow_dispatch:
 
