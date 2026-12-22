@@ -93,7 +93,12 @@ LAB_DIR=/tmp/forme-lab node tests/shots.mjs /tmp/forme-shots evening    # one
 
 ## Releases
 
-Every push to `main` that changes more than docs is checked, built, signed and published as a [release](https://github.com/Omdeepb69/Forme/releases) by [`release.yml`](.github/workflows/release.yml). The last number of the version goes up by itself. For a bigger step, change `version` in `package.json`, for example to `1.1.0`.
+Every push to `main` that changes more than docs is checked, built, signed and published as a [release](https://github.com/Omdeepb69/Forme/releases) by [`release.yml`](.github/workflows/release.yml). The last number of the version goes up by itself. From the command line, commit your changes and run:
+
+```bash
+./release.sh          # check, push and release the next number
+./release.sh 1.1.0    # start a new series
+```
 
 The workflow needs two repository secrets, under **Settings → Secrets and variables → Actions**. Without them it still builds, but doesn't release.
 
