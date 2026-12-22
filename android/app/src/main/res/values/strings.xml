@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Forme</string>
+    <string name="title_activity_main">Forme</string>
+    <string name="package_name">app.forme.journal</string>
+    <string name="custom_url_scheme">app.forme.journal</string>
+    <string name="widget_empty">What belongs on today\'s page?</string>
+    <string name="widget_about">The lines you set this morning, and which are in ink</string>
+</resources>

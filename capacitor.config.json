@@ -1,0 +1,23 @@
+{
+  "appId": "app.forme.journal",
+  "appName": "Forme",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#f2a7b5"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "launchShowDuration": 3000,
+      "backgroundColor": "#f2a7b5",
+      "showSpinner": false
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_forme",
+      "iconColor": "#d8452f"
+    },
+    "SystemBars": {
+      "style": "LIGHT"
+    }
+  }
+}

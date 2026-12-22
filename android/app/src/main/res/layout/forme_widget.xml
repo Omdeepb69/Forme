@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/sheet" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp" android:background="#F2A7B5">
+    <TextView android:id="@+id/date" style="@style/WidgetText" android:textSize="13sp" android:fontFamily="serif" />
+    <Space android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+    <TextView android:id="@+id/empty" style="@style/WidgetText" android:textSize="22sp" android:maxLines="3" android:text="@string/widget_empty" />
+    <TextView android:id="@+id/line_1" style="@style/WidgetText" android:visibility="gone" />
+    <TextView android:id="@+id/line_2" style="@style/WidgetText" android:visibility="gone" />
+    <TextView android:id="@+id/line_3" style="@style/WidgetText" android:visibility="gone" />
+</LinearLayout>

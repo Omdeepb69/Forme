@@ -1,0 +1,9 @@
+node_modules
+dist
+signing
+.svelte-kit
+*.log
+Forme.apk
+*.jks
+*.keystore
+keystore.properties
